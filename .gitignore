@@ -1,0 +1,8 @@
+# Hugo build output
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# Personal Claude Code files
+CLAUDE.local.md
+.claude/settings.local.json

@@ -1,0 +1,35 @@
+baseURL = "https://agenticmusings.com/"
+locale = "en-us"
+title = "Agentic Musings"
+
+[params]
+  description = "Notes from making AI agents, and small local models in particular, do real software work."
+  author = "Freddy Guime"
+
+[taxonomies]
+  tag = "tags"
+  series = "series"
+
+[services.rss]
+  limit = 20
+
+[markup.highlight]
+  style = "github"
+  noClasses = true
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[menus]
+  [[menus.main]]
+    name = "Posts"
+    pageRef = "/posts"
+    weight = 10
+  [[menus.main]]
+    name = "Small Weights"
+    pageRef = "/series/small-weights"
+    weight = 20
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 30

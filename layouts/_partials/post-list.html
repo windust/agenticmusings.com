@@ -1,0 +1,11 @@
+<ul class="post-list">
+  {{- range . }}
+  <li>
+    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+    {{- with .Summary }}<p>{{ . | plainify | truncate 200 }}</p>{{ end }}
+  </li>
+  {{- else }}
+  <li>Nothing published yet.</li>
+  {{- end }}
+</ul>

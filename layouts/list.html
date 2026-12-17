@@ -1,0 +1,6 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+{{ with .OutputFormats.Get "rss" }}<p class="feed"><a href="{{ .RelPermalink }}">RSS for this page</a></p>{{ end }}
+{{ partial "post-list.html" .Pages }}
+{{ end }}
