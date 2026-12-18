@@ -62,7 +62,7 @@ The workflow builds with `--baseURL` taken from the Pages settings, so links are
 
 ## One-time setup status
 
-- [ ] GitHub: Settings -> Pages -> Source = "GitHub Actions".
+- [x] GitHub: Settings -> Pages -> Source = "GitHub Actions" (enabled 2026-12-17).
 - [ ] Custom domain `agenticmusings.com`: set it in Settings -> Pages, add the DNS records GitHub
       lists (apex A/AAAA records, `www` CNAME to `windust.github.io`), then enable "Enforce HTTPS".
 - [ ] `smallweights.com`: register it and redirect it to
